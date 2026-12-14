@@ -11,7 +11,7 @@
 
 ## 分发
 
-- `release/JinliangConsole-1.0.0-win10-x64.zip`：解压后双击 `start.cmd`，内置 Python 3.12 运行时；默认打开 `http://127.0.0.1:8778`。自检需本机可访问 `krysuyvovnonnece.cn`。
+- `release/JinliangConsole-1.0.0-win10-x64.zip`（同一文件也发布在 [Releases](https://github.com/alistrode/jinliang-console/releases)）：解压后双击 `start.cmd`，内置 Python 3.12 运行时；默认打开 `http://127.0.0.1:8778`。自检需本机可访问 `krysuyvovnonnece.cn`。
 - 校验：`release/SHA256SUMS`；包清单：`release/PACKAGE.json`。
 - 源码运行：在 `src/` 下执行 `python server.py`（Python 3.8+ 标准库即可）。
 
