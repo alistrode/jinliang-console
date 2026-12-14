@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f0f5f7">
+<title>津梁 · 投稿</title>
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+
+<div class="scene">
+  <header class="brand">
+    <img class="mark" src="/web/assets/logo.svg" alt="" width="34" height="34">
+    <div class="brand-text">
+      <b>津梁</b>
+      <span>投稿</span>
+    </div>
+    <div class="stamp" id="stamp">—</div>
+  </header>
+
+  <main class="app">
+
+    <section class="hero card accent">
+      <h1 class="verdict" id="verdict">正在读状态…</h1>
+      <p class="why" id="why"></p>
+      <div class="metrics" id="metrics"></div>
+      <div class="acts">
+        <button class="btn" id="btn-probe">重新自检</button>
+        <button class="link" data-open="sec-endpoints">该改哪几个端点</button>
+        <button class="link" data-open="sec-sent">已投的两家</button>
+      </div>
+    </section>
+
+    <details id="sec-endpoints" class="card">
+      <summary><span>端点 · 匿名能不能看到</span><span class="n" id="n-endpoints">—</span></summary>
+      <div class="body">
+        <table class="t" id="probe-tbl"><tbody></tbody></table>
+        <div class="spark" id="spark"></div>
+        <p class="foot" id="spark-cap">每次自检一根柱，越高越通透</p>
+      </div>
+    </details>
+
+    <details id="sec-sent" class="card">
+      <summary><span>已投 · 回执与下一步</span><span class="n" id="n-sent">—</span></summary>
+      <div class="body" id="subs"></div>
+    </details>
+
+    <details id="sec-blocked" class="card">
+      <summary><span>阻塞 · 卡在哪</span><span class="n" id="n-blocked">—</span></summary>
+      <div class="body" id="blocked"></div>
+    </details>
+
+    <details id="sec-ledger" class="card">
+      <summary><span>台账 · 36 家</span><span class="n" id="n-ledger">—</span></summary>
+      <div class="body">
+        <div class="filters">
+          <input id="q" placeholder="搜榜单 / 域名" autocomplete="off">
+          <select id="f-status">
+            <option value="">全部</option>
+            <option>未提交</option><option>阻塞</option><option>已投</option>
+            <option>已收录</option><option>被拒</option><option>不适用</option>
+          </select>
+        </div>
+        <table class="t compact" id="ledger-tbl"><tbody></tbody></table>
+        <p class="foot" id="ledger-foot">—</p>
+      </div>
+    </details>
+
+    <details id="sec-assets" class="card">
+      <summary><span>素材 · 直接复制</span><span class="n">3 段</span></summary>
+      <div class="body">
+        <div class="asset"><div class="asset-head"><span>一句话</span><button class="link" data-copy="a1">复制</button></div><pre id="a1">一个接口接通 OpenAI、Claude、Gemini 与国产模型，按量计费。</pre></div>
+        <div class="asset"><div class="asset-head"><span>百字介绍</span><button class="link" data-copy="a2">复制</button></div><pre id="a2">津梁是面向开发者与小型团队的 AI API 中转服务。提供 OpenAI、Anthropic、Gemini 兼容接口，一个 Key 调用 OpenAI、Claude、Gemini、DeepSeek、GLM、Kimi 等模型；按量计费，提供用量明细与模型倍率公示，支持支付宝/微信充值。接口基址 https://krysuyvovnonnece.cn/v1。</pre></div>
+        <div class="asset"><div class="asset-head"><span>反链代码</span><button class="link" data-copy="a3">复制</button></div><pre id="a3">&lt;a href="https://apitokennav.com/" target="_blank" rel="noopener"&gt;API 中转站导航&lt;/a&gt;</pre></div>
+        <p class="foot">简介里别出现 <code>{ }</code> —— Veridrop 判「不支持 HTML 或模板语法」直接 400。</p>
+      </div>
+    </details>
+
+    <p class="bottom">v5 · 本地 · 零依赖</p>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="/web/app.js"></script>
+</body>
+</html>

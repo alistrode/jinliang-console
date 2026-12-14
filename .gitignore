@@ -1,0 +1,10 @@
+# 本机私密运行状态
+src/data/submissions.json
+src/data/history.json
+src/data/*.tmp
+
+# 缓存与临时文件
+**/__pycache__/
+*.pyc
+*.log
+*.tmp

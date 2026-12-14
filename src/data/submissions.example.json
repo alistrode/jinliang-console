@@ -1,0 +1,13 @@
+[
+  {
+    "id": "example",
+    "name": "Example 榜单",
+    "url": "https://example.com/submit",
+    "account": "you@example.com",
+    "ref": "申请 ID / 工单号",
+    "status": "未提交",
+    "submittedAt": "2026-01-01",
+    "note": "",
+    "nextAction": ""
+  }
+]
