@@ -1,0 +1,42 @@
+{
+  "name": "JinliangConsole",
+  "display_name": "津梁中控台",
+  "version": "1.0.0",
+  "platform": "win10",
+  "arch": "x64",
+  "entrypoint": "start.cmd",
+  "runtime": {
+    "language": "Python",
+    "version": "3.12.2",
+    "mode": "bundled",
+    "path": "runtime/python"
+  },
+  "package": {
+    "file": "JinliangConsole-1.0.0-win10-x64.zip",
+    "size_bytes": 16019095,
+    "sha256": "87b7b5d432cbb2dd1ca7b36c10f68265d0942cc1d44d74376c86d65720b62a04"
+  },
+  "source": {
+    "commit": "e8da9985c4ed0737065ab802f1de59d6e56ec97c",
+    "path": "src/",
+    "file_count": 22,
+    "files_sha256": "1a0d480983f7eb3aa19098c9ef76e60d08935c61cf9ddb12164d14abe13c54b0",
+    "files_sha256_algorithm": "SHA-256 over sorted lines '<relative_path>:<file_sha256>\\n' for packaged non-runtime files"
+  },
+  "contains_credentials": false,
+  "includes": [
+    "src (server, web frontend, docs)",
+    "data/ledger.json (public 36-entry ledger seed) and submissions.example.json",
+    "preview images (private submission screenshot excluded)",
+    "runtime/python (Python 3.12.2 runtime, standard library only)"
+  ],
+  "excludes": [
+    "data/submissions.json (account/contact/application receipts)",
+    "data/history.json (self-check snapshots / run log)",
+    "preview/sent.png (contains local submission information)",
+    "__pycache__/ and temporary files"
+  ],
+  "built_at_utc": "2026-12-14T16:10:31Z",
+  "product": "local web control panel",
+  "third_party_dependencies": []
+}
