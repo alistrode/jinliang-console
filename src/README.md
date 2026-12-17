@@ -1,7 +1,7 @@
 # 津梁 · 投稿中控台
 
 本地跑的一个小面板，用来盯两件事：**收录申请走到哪一步**、**站点还能不能被匿名审阅**。
-零依赖，只用 Python 标准库。当前交付版本 **v1.0.0**（界面 v5）。
+零依赖，只用 Python 标准库。当前交付版本 **v1.0.1**（界面 v5）。
 
 > Windows 自包含分发包见仓库 `release/`：解压后双击 `start.cmd`，内置 Python 运行时，目标机器无需另装 Python。
 
@@ -13,6 +13,8 @@
 > 程序本体在项目目录中，桌面只有快捷方式；快捷方式丢了就右键 `start.cmd` → 发送到桌面。
 > `start.cmd` 优先使用分发包内的 `runtime\python\python.exe`，源码目录没有内置运行时则回退到系统 `python`。
 > 换端口：改 `server.py` 顶部 `PORT = 8778`。
+
+分发包内附桌面快捷方式原文件 `shortcuts\津梁中控台.lnk`（仓库内为 `src/shortcuts/津梁中控台.lnk`）；它指向本机项目目录与图标，内含本机绝对路径，仅用于恢复原桌面入口。
 
 ## 四个页签
 
@@ -91,6 +93,6 @@ data/history.json             每次自检的快照，只留最近 200 条（运
 
 ## 分发（Windows x64）
 
-- 自包含包：`release/JinliangConsole-1.0.0-win10-x64.zip`，解压后双击 `start.cmd`（内置 Python 3.12 运行时；仅支持 Windows x64）。
+- 自包含包：`release/JinliangConsole-1.0.1-win10-x64.zip`，解压后双击 `start.cmd`（内置 Python 3.12 运行时；仅支持 Windows x64）。
 - 默认监听 `127.0.0.1:8778`，需本机可访问 `krysuyvovnonnece.cn` 才能自检通过。
 - 源码运行：在 `src/` 下执行 `python server.py`（Python 3.8+ 标准库即可）。

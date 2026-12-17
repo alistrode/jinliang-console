@@ -8,3 +8,5 @@ src/data/*.tmp
 *.pyc
 *.log
 *.tmp
+*.lnk
+!src/shortcuts/*.lnk
