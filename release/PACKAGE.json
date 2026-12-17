@@ -1,7 +1,7 @@
 {
   "name": "JinliangConsole",
   "display_name": "津梁中控台",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "platform": "win10",
   "arch": "x64",
   "entrypoint": "start.cmd",
@@ -12,20 +12,21 @@
     "path": "runtime/python"
   },
   "package": {
-    "file": "JinliangConsole-1.0.0-win10-x64.zip",
-    "size_bytes": 16019095,
-    "sha256": "87b7b5d432cbb2dd1ca7b36c10f68265d0942cc1d44d74376c86d65720b62a04"
+    "file": "JinliangConsole-1.0.1-win10-x64.zip",
+    "size_bytes": 16020886,
+    "sha256": "9cc5ec389edd3230d14edba9266bc2078511e23ec5354db3dc240884d449ea68"
   },
   "source": {
-    "commit": "e8da9985c4ed0737065ab802f1de59d6e56ec97c",
+    "commit": "11869b6178b1233395ef24bd9a2d32f0bedb79ca",
     "path": "src/",
-    "file_count": 22,
-    "files_sha256": "1a0d480983f7eb3aa19098c9ef76e60d08935c61cf9ddb12164d14abe13c54b0",
+    "file_count": 24,
+    "files_sha256": "131d856e2e7bf8688e07003e2ba55392677fce62e3ac04fe045d639e838d324b",
     "files_sha256_algorithm": "SHA-256 over sorted lines '<relative_path>:<file_sha256>\\n' for packaged non-runtime files"
   },
   "contains_credentials": false,
   "includes": [
-    "src (server, web frontend, docs)",
+    "src (server, web frontend, docs, desktop shortcut original)",
+    "shortcuts/津梁中控台.lnk (contains local absolute paths; for restoring the original desktop entry)",
     "data/ledger.json (public 36-entry ledger seed) and submissions.example.json",
     "preview images (private submission screenshot excluded)",
     "runtime/python (Python 3.12.2 runtime, standard library only)"
@@ -36,7 +37,7 @@
     "preview/sent.png (contains local submission information)",
     "__pycache__/ and temporary files"
   ],
-  "built_at_utc": "2026-12-14T16:10:31Z",
+  "built_at_utc": "2026-12-17T15:29:39Z",
   "product": "local web control panel",
   "third_party_dependencies": []
 }
